@@ -21,8 +21,8 @@ A simple Python script built with `boto3` to manage AWS S3 buckets and files in 
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com<your-username>/<your-repo-name>.git
-   cd <your-repo-name>
+   git clone https://github.com/nishirajsingh/python-s3-manager.git
+   cd python-s3-manager
    ```
 
 2. **Install `boto3`:**
@@ -50,4 +50,6 @@ No AWS access keys or secrets are written inside the Python code. When `boto3.cl
 This keeps your AWS keys safe and prevents accidental leaks when pushing code to GitHub.
 
 ## Output Screenshot
+<img width="898" height="308" alt="Screenshot 2026-12-04 165435" src="https://github.com/user-attachments/assets/598b010e-f9f0-448b-b456-d4f82a49a094" />
+
 
